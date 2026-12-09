@@ -15,14 +15,14 @@ AI agents forget everything between sessions. A vault fixes that, but only if th
 **Before a task**
 - Pulls the latest state, without ever resetting your local changes
 - Reads your entry note and follows your conventions
-- Searches first and reads only what matters, which saves tokens
+- Searches first, then reads only the sections that matter, which saves tokens
 
 **After a task**
 - Writes back only verified, lasting facts, with a date
-- Updates existing notes instead of piling up new ones
+- Updates existing notes instead of piling up new ones, and keeps `[[links]]` working
 - Never writes secrets, never deletes or moves notes unasked
 - Stages only its own changes, checks them for secrets, commits
-- Pushes only if you allowed it, and never force-pushes
+- Pushes only if you allowed it, never force-pushes, and asks you when there is a merge conflict
 
 ## Install
 
