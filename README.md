@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="vault-pflege/assets/icon.svg" alt="vault-pflege icon" width="96" height="96">
+  <img src="vault-care/assets/icon.svg" alt="vault-care icon" width="96" height="96">
 </p>
 
-<h1 align="center">vault-pflege</h1>
+<h1 align="center">vault-care</h1>
 
-An [Agent Skill](https://agentskills.io) that turns your **Git-backed Markdown or Obsidian vault into long-term memory** for your AI coding agent. *Vault-Pflege* is German for "vault care".
+An [Agent Skill](https://agentskills.io) that turns your **Git-backed Markdown or Obsidian vault into long-term memory** for your AI coding agent.
 
 ## Why
 
@@ -27,16 +27,16 @@ AI agents forget everything between sessions. A vault fixes that, but only if th
 ## Install
 
 ```bash
-npx skills add julian-dev0/vault-pflege
+npx skills add julian-dev0/vault-care
 ```
 
 Or copy the folder by hand:
 
 ```bash
-git clone https://github.com/julian-dev0/vault-pflege.git
-cp -r vault-pflege/vault-pflege ~/.claude/skills/    # Claude Code
-cp -r vault-pflege/vault-pflege ~/.codex/skills/     # Codex
-cp -r vault-pflege/vault-pflege ~/.gemini/skills/    # Gemini CLI
+git clone https://github.com/julian-dev0/vault-care.git
+cp -r vault-care/vault-care ~/.claude/skills/    # Claude Code
+cp -r vault-care/vault-care ~/.codex/skills/     # Codex
+cp -r vault-care/vault-care ~/.gemini/skills/    # Gemini CLI
 ```
 
 ## Setup
@@ -45,7 +45,7 @@ Tell your agent where the vault is, for example in `CLAUDE.md` or `AGENTS.md`:
 
 ```markdown
 ## Vault
-- My vault is at `~/notes` (Git repository). Use the vault-pflege skill.
+- My vault is at `~/notes` (Git repository). Use the vault-care skill.
 - Read it before each task and write confirmed results back afterwards.
 - You may commit and push the vault without asking.
 ```

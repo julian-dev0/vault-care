@@ -1,5 +1,5 @@
 ---
-name: vault-pflege
+name: vault-care
 description: Use a Git-backed Markdown or Obsidian vault as the agent's long-term memory. Reads the relevant notes before a task and writes confirmed new facts and decisions back afterwards, then commits safely. Use whenever the user mentions their vault, notes, knowledge base or second brain, asks to remember, document or look up something there, and at the start and end of project work if the user's instructions name a vault.
 ---
 
