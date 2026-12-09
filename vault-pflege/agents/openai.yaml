@@ -1,0 +1,8 @@
+interface:
+  display_name: Vault Care
+  short_description: Use a Markdown vault as long-term memory
+  default_prompt: Use $vault-pflege to read my vault before this task and record the result afterwards.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
